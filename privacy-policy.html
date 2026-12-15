@@ -109,9 +109,10 @@
             height: 50px;
         }
 
-        .logo span {
-            font-size: 28px;
-            font-weight: 500;
+        .logo img.wordmark,
+        .navbar-badge img.wordmark {
+            width: auto;
+            height: 26px;
         }
 
         .privacy-policy h1 {
@@ -193,7 +194,11 @@
                     <source srcset="./Assets/Icon_Light.png" media="(prefers-color-scheme: light)">
                     <img src="./Assets/Icon_Light.png" alt="Toasty Icon">
                 </picture>
-                <span>Toasty</span>
+                <picture>
+          <source srcset="./Assets/Wordmark_Dark.png" media="(prefers-color-scheme: dark)">
+          <source srcset="./Assets/Wordmark_Light.png" media="(prefers-color-scheme: light)">
+          <img class="wordmark" src="./Assets/Wordmark_Light.png" alt="Toasty">
+        </picture>
             </a>
         </nav>
     </header> -->
@@ -206,7 +211,11 @@
                     <source srcset="./Assets/Icon_Light.png" media="(prefers-color-scheme: light)">
                     <img src="./Assets/Icon_Light.png" alt="Toasty Icon">
                 </picture>
-                <span>Toasty</span>
+                <picture>
+          <source srcset="./Assets/Wordmark_Dark.png" media="(prefers-color-scheme: dark)">
+          <source srcset="./Assets/Wordmark_Light.png" media="(prefers-color-scheme: light)">
+          <img class="wordmark" src="./Assets/Wordmark_Light.png" alt="Toasty">
+        </picture>
             </div>
             <h1>Privacy Policy</h1>
 <p class="effective-date">Effective Date: January 12, 2026</p>
